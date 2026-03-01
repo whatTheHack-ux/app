@@ -39,6 +39,15 @@ Web-Anwendung zur Live-Video-Übertragung von einem ESP32-S3 Kameramodul über U
 - P2: Netzwerk-Konfiguration über UI
 - P2: Statistik-Verlauf/Graphen
 
+## React Native Mobile App (01.03.2026)
+- ✅ Cross-Platform App (iOS + Android)
+- ✅ WebSocket-basiertes Streaming
+- ✅ StreamScreen mit Live-Video, HUD, Steuerung
+- ✅ SettingsScreen für Server-Konfiguration
+- ✅ Expo-basiert für einfaches Building
+- Pfad: `/app/esp32-stream-app/`
+
 ## Nächste Schritte
-1. Testen mit echtem ESP32-S3 Hardware
-2. Optional: Stream-Recording hinzufügen
+1. App lokal mit `npx expo start` testen
+2. IPA/APK mit `npx eas build` erstellen
+3. Optional: Stream-Recording hinzufügen
