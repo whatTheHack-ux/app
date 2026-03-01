@@ -11,7 +11,6 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import * as ScreenOrientation from 'expo-screen-orientation';
-import * as Brightness from 'expo-brightness';
 import StreamService, { StreamFrame } from '../services/StreamService';
 import StorageService from '../services/StorageService';
 
