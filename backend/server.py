@@ -175,6 +175,12 @@ async def shutdown_event():
 async def root():
     return {"message": "ESP32-S3 Live Stream Server"}
 
+# Health endpoint for production deployment
+@app.get("/health")
+async def health_check():
+    """Health check endpoint for Kubernetes"""
+    return {"status": "healthy", "service": "esp32-stream-server"}
+
 @api_router.get("/stream/stats", response_model=StreamStats)
 async def get_stream_stats():
     """Get current stream statistics"""
