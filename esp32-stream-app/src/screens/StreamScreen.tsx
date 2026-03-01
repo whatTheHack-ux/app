@@ -67,14 +67,10 @@ export default function StreamScreen({ navigation }: any) {
     setIsFullscreen(!isFullscreen);
   }, [isFullscreen]);
 
-  // Handle brightness
+  // Handle brightness (visual only, no system brightness)
   const handleBrightnessChange = useCallback(async (value: number) => {
     setBrightness(value);
-    try {
-      await Brightness.setBrightnessAsync(value);
-    } catch (e) {
-      console.log('Brightness nicht verfügbar');
-    }
+    // Note: System brightness requires expo-brightness package
   }, []);
 
   // LED Toggle
