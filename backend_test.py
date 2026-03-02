@@ -11,7 +11,7 @@ from datetime import datetime
 import time
 
 class ESP32StreamAPITester:
-    def __init__(self, base_url="https://ipa-tool.preview.emergentagent.com"):
+    def __init__(self, base_url="https://iot-video-feed.preview.emergentagent.com"):
         self.base_url = base_url
         self.tests_run = 0
         self.tests_passed = 0
